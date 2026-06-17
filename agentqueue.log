@@ -1,0 +1,381 @@
+[agentqueue] server error: listen EADDRINUSE: address already in use :::3456
+[agentqueue] server error: listen EADDRINUSE: address already in use :::3456
+[agentqueue] server error: listen EADDRINUSE: address already in use :::3456
+[agentqueue] server error: listen EADDRINUSE: address already in use :::3456
+[agentqueue] proxy listening on :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms concurrent=1 jitter=500ms
+[agentqueue] status on :3458/
+[agentqueue] shutting down…
+[agentqueue] proxy listening on :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms concurrent=1 jitter=500ms
+[agentqueue] status on :3458/
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1 jitter=500ms
+[agentqueue] status on :3458/
+[queue] → #1   | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=7679ms
+[queue] → #2   | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=20459ms
+[queue] → #3   | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=8442ms
+[queue] → #4   | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=14577ms
+[queue] → #5   | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=0ms total=6194ms
+[queue] → #6   | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=27471ms
+[queue] → #7   | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=0ms total=9577ms
+[queue] → #8   | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=8038ms
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=3ms total=7108ms
+[queue] → #2 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=6173ms
+[queue] → #3 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=8574ms
+[queue] → #4 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=7184ms
+[queue] → #5 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=4635ms
+[queue] 429 detected, backoff interval → 4000ms
+[queue] → #6 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=3671ms
+[queue] 429 detected, backoff interval → 8000ms
+[queue] → #7 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=3647ms total=6787ms
+[queue] 429 detected, backoff interval → 16000ms
+[queue] → #8 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=10890ms total=15254ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #9 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=21346ms total=24514ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #10 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=18900ms total=24261ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #11 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=6065ms total=10208ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #12 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=11ms total=5106ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #13 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=3ms total=5018ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #14 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=3396ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #15 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2ms total=8842ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #16 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=5ms total=4051ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #17 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=25797ms total=28255ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #18 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=26843ms total=33861ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #19 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20968ms total=24071ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #20 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=22694ms total=25732ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #21 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=19330ms total=23686ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #22 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=6222ms total=8719ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #23 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2ms total=3268ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #24 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2ms total=2746ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #25 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=4423ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #26 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=17ms total=3203ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #27 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=9266ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #28 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20684ms total=26250ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #29 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=23808ms total=28576ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #30 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=23324ms total=29042ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #31 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20060ms total=23403ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #32 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=18456ms total=20910ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #33 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=11810ms total=14715ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #34 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=4342ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #35 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=5ms total=3588ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #36 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms total=4011ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #37 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=32405ms
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=3ms total=28595ms
+[queue] → #2 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=28717ms
+[queue] → #3 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=23083ms
+[queue] → #4 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=20527ms
+[queue] → #5 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=23158ms
+[queue] → #6 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=21078ms
+[queue] → #7 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=4ms total=17196ms
+[queue] → #8 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=7ms total=26797ms
+[queue] → #9 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=12915ms
+[queue] → #10 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=52ms total=13334ms
+[queue] → #11 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=14ms total=12928ms
+[queue] → #12 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=14409ms
+[queue] → #13 ? / | RPM=5/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=18117ms
+[queue] → #14 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=21082ms
+[queue] → #15 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms total=16464ms
+[queue] → #16 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms total=19324ms
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=12444ms
+[queue] → #2 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=12185ms
+[queue] → #3 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=13528ms
+[queue] → #4 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=4ms ttfb=13777ms
+[queue] → #5 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=16345ms
+[queue] → #6 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=18024ms
+[queue] → #7 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=14244ms
+[queue] → #8 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=17512ms
+[queue] → #9 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=11525ms
+[queue] → #10 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=21542ms
+[queue] → #11 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=22185ms
+[queue] → #12 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=22613ms
+[queue] → #13 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 500 | wait=1ms ttfb=662ms
+[queue] → #14 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1141ms ttfb=22128ms
+[queue] → #15 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=6267ms
+[queue] 429 detected, backoff interval → 4000ms
+[queue] → #16 ? / | RPM=5/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=4643ms
+[queue] 429 detected, backoff interval → 8000ms
+[queue] → #17 ? / | RPM=5/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2666ms ttfb=6854ms
+[queue] 429 detected, backoff interval → 16000ms
+[queue] → #18 ? / | RPM=6/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=9996ms ttfb=13705ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #19 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=22032ms ttfb=26999ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #20 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=17179ms ttfb=22649ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #21 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=4877ms ttfb=11021ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #22 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=7107ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #23 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=5162ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #24 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=7884ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #25 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2ms ttfb=9104ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #26 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=5512ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #27 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=24293ms ttfb=32606ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #28 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20681ms ttfb=26700ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #29 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=22221ms ttfb=27873ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #30 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20060ms ttfb=25969ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #31 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=14614ms ttfb=18014ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #32 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=7221ms ttfb=12654ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #33 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=2500ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #34 ? / | RPM=2/28 | queue=0
+[proxy] GET /v1/models → 404 | wait=1ms ttfb=7ms
+[queue] → #35 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=149ms ttfb=5933ms
+[queue] 429 detected, backoff interval → 4000ms
+[queue] → #36 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=4746ms
+[queue] 429 detected, backoff interval → 8000ms
+[queue] → #37 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=3ms ttfb=4119ms
+[queue] 429 detected, backoff interval → 16000ms
+[queue] → #38 ? / | RPM=1/28 | queue=0
+[proxy] GET /v1/models → 404 | wait=1ms ttfb=16ms
+[queue] → #39 ? / | RPM=2/28 | queue=0
+[proxy] HEAD / → 200 | wait=21ms ttfb=23ms
+[queue] → #40 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 500 | wait=1ms ttfb=301618ms
+[queue] → #41 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 503 | wait=4923ms ttfb=4925ms
+[queue] → #42 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 500 | wait=1281ms ttfb=302901ms
+[queue] → #43 ? / | RPM=1/28 | queue=3
+[proxy] POST /v1/messages?beta=true → 503 | wait=34850ms ttfb=34851ms
+[queue] → #44 ? / | RPM=2/28 | queue=3
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/chat/completions → 404 | wait=2ms ttfb=35ms
+[queue] → #2 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 500 | wait=1733ms ttfb=303374ms
+[queue] → #3 ? / | RPM=1/28 | queue=3
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=4634ms
+[queue] → #2 ? / | RPM=2/28 | queue=0
+[proxy] HEAD / → 200 | wait=1ms ttfb=3ms
+[queue] → #3 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=16808ms
+[queue] → #4 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=0ms ttfb=18580ms
+[queue] → #5 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=3283ms
+[queue] 429 detected, backoff interval → 4000ms
+[queue] → #6 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=323ms ttfb=6621ms
+[queue] 429 detected, backoff interval → 8000ms
+[queue] → #7 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=670ms ttfb=7864ms
+[queue] 429 detected, backoff interval → 16000ms
+[queue] → #8 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=7091ms ttfb=12121ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #9 ? / | RPM=5/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=20944ms ttfb=25443ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #10 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=16319ms ttfb=25089ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #11 ? / | RPM=2/28 | queue=1
+[agentqueue] shutting down…
+[agentqueue] proxy :3456 → 127.0.0.1:3457
+[agentqueue] interval=2000ms rpm=28/60s concurrent=1
+[agentqueue] status/api on :3458/
+[queue] → #1 ? / | RPM=1/28 | queue=0
+[proxy] HEAD / → 200 | wait=1ms ttfb=9ms
+[queue] → #2 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=3500ms
+[queue] → #3 ? / | RPM=3/28 | queue=0
+[proxy] HEAD / → 200 | wait=0ms ttfb=1ms
+[queue] → #4 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=12979ms
+[queue] → #5 ? / | RPM=5/28 | queue=0
+[proxy] HEAD / → 200 | wait=1ms ttfb=3ms
+[queue] → #6 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=11388ms
+[queue] → #7 ? / | RPM=1/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 500 | wait=3ms ttfb=904ms
+[queue] → #8 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=710ms ttfb=17416ms
+[queue] → #9 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=12739ms
+[queue] → #10 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=11194ms
+[queue] → #11 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=2ms ttfb=12450ms
+[queue] → #12 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 200 | wait=1ms ttfb=14541ms
+[queue] → #13 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=8841ms
+[queue] 429 detected, backoff interval → 4000ms
+[queue] → #14 ? / | RPM=3/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=1ms ttfb=4386ms
+[queue] 429 detected, backoff interval → 8000ms
+[queue] → #15 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=2907ms ttfb=7862ms
+[queue] 429 detected, backoff interval → 16000ms
+[queue] → #16 ? / | RPM=5/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=9438ms ttfb=12866ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #17 ? / | RPM=4/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=22953ms ttfb=26197ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #18 ? / | RPM=2/28 | queue=0
+[proxy] POST /v1/messages?beta=true → 429 | wait=17228ms ttfb=22666ms
+[queue] 429 detected, backoff interval → 30000ms
+[queue] → #19 ? / | RPM=2/28 | queue=0
+[proxy] GET / → 200 | wait=1ms ttfb=17ms
+[queue] → #20 ? / | RPM=3/28 | queue=0
+[proxy] GET / → 200 | wait=2442ms ttfb=2447ms
+[agentqueue] shutting down…

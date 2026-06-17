@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.agentqueue</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/node</string>
+        <string>/Users/susu/git/agentqueue/src/index.js</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/susu/git/agentqueue</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/susu/git/agentqueue/agentqueue.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/susu/git/agentqueue/agentqueue.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>AQ_CONFIG</key>
+        <string>/Users/susu/git/agentqueue/config.json</string>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    </dict>
+</dict>
+</plist>

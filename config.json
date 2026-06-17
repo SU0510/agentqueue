@@ -1,0 +1,18 @@
+{
+  "LISTEN_PORT": 3456,
+  "TARGET_HOST": "127.0.0.1",
+  "TARGET_PORT": 3457,
+  "MIN_INTERVAL_MS": 2000,
+  "JITTER_MS": 500,
+  "MAX_CONCURRENT": 1,
+  "QUEUE_TIMEOUT_MS": 120000,
+  "STATUS_PORT": 3458,
+  "RPM_LIMIT": 28,
+  "RPM_WINDOW_MS": 60000,
+  "BACKOFF": {
+    "enabled": true,
+    "factor": 2,
+    "max_interval_ms": 30000,
+    "recover_ms": 30000
+  }
+}

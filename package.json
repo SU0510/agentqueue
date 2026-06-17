@@ -1,0 +1,20 @@
+{
+  "name": "agentqueue",
+  "version": "1.0.0",
+  "description": "Rate-limiting proxy for Claude Code Router",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "type": "commonjs",
+  "license": "ISC",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0"
+  }
+}
+,
+  "bin": {
+    "agentqueue-tui": "./src/tui-client.js"
+  }
